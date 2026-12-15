@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "smarfle"
+version = "0.1.0"
+description = "Official Python client for the Smarfle API. Read and write customers, jobs, invoices and services, and verify webhooks, for home service businesses on Smarfle."
+readme = "README.md"
+requires-python = ">=3.8"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Smarfle", email = "founder@smarfle.com" }]
+keywords = ["smarfle", "field service", "field service management", "crm", "home services", "scheduling", "invoicing", "api client", "webhooks", "sdk"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Office/Business",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+  "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://www.smarfle.com"
+Documentation = "https://www.smarfle.com/docs/api"
+"API spec" = "https://www.smarfle.com/api/v1/openapi.json"
+Source = "https://github.com/harrylaurel/smarfle-python"
+Issues = "https://github.com/harrylaurel/smarfle-python/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/smarfle"]
